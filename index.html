@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#303827">
+    <title>Orla Joalheria — Catálogo de joias</title>
+    <meta name="description" content="Descubra anéis, brincos, colares, pulseiras e braceletes da Orla Joalheria. Explore as peças femininas e masculinas e faça seu pedido pelo WhatsApp.">
+    <link rel="canonical" href="https://orlajoias.vercel.app/">
+    <link rel="icon" href="/monograma.webp" type="image/webp">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Orla Joalheria">
+    <meta property="og:title" content="Orla Joalheria — Catálogo de joias">
+    <meta property="og:description" content="Conheça a Coleção Essência. Escolha suas joias e envie sua seleção à Orla pelo WhatsApp.">
+    <meta property="og:url" content="https://orlajoias.vercel.app/">
+    <meta property="og:image" content="https://orlajoias.vercel.app/images/og-orla.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Orla Joalheria. Anel dourado de curvas orgânicas sobre pedra clara.">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Orla Joalheria — Catálogo de joias">
+    <meta name="twitter:description" content="Conheça a Coleção Essência e escolha suas joias para pedir pelo WhatsApp.">
+    <meta name="twitter:image" content="https://orlajoias.vercel.app/images/og-orla.webp">
+    <meta name="twitter:image:alt" content="Orla Joalheria. Anel dourado de curvas orgânicas sobre pedra clara.">
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body id="inicio">
+    <a class="skip" href="#catalogo">Pular para o catálogo</a>
+    <div class="announcement"><span aria-hidden="true">✧</span> Pedidos e atendimento pelo WhatsApp <span aria-hidden="true">✧</span></div>
+    <header class="header">
+      <div class="header-inner wrap">
+        <a class="brand" href="#inicio" aria-label="Orla Joalheria, início"><img src="/monograma.webp" width="46" height="46" alt=""><span>ORLA<small>JOALHERIA</small></span></a>
+        <nav class="desktop-nav" aria-label="Navegação principal">
+          <a href="#catalogo" data-audience="Todas" aria-current="page">Catálogo</a>
+          <a href="#catalogo" data-audience="Feminino">Feminino</a>
+          <a href="#catalogo" data-audience="Masculino">Masculino</a>
+        </nav>
+        <div class="header-tools">
+          <button class="search-trigger icon-button" data-search aria-label="Buscar joias"><i data-icon="search"></i></button>
+          <span class="separator"></span>
+          <button class="bag-trigger" data-bag><i data-icon="bag"></i><span>Sacola</span><b class="bag-count">0</b></button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <button class="mobile-search" data-search><i data-icon="search"></i>Buscar uma joia</button>
+      <section class="campaign" aria-label="Destaques da coleção">
+        <div class="campaign-track">
+          <article class="hero panel" id="destaque-1">
+            <picture><source media="(max-width: 700px)" srcset="/images/editorial/essencia-mobile.webp"><img src="/images/editorial/essencia.webp" alt="" fetchpriority="high" width="1920" height="640"></picture>
+            <div class="hero-inner wrap"><div class="hero-copy">
+              <p class="eyebrow"><span class="short-line"></span>Coleção Essência</p>
+              <h1>Forma &amp; <em>essência.</em></h1>
+              <p class="intro">Curvas orgânicas, metais luminosos.<br>Joias para acompanhar o seu ritmo.</p>
+              <a class="primary hero-cta" href="#catalogo" data-audience="Todas">Explorar catálogo</a>
+            </div></div>
+            <button class="hero-product" data-product="anel-onda"><span class="hotspot">+</span> Anel Onda</button>
+          </article>
+          <article class="feature female panel" id="destaque-2">
+            <picture><source media="(max-width: 700px)" srcset="/images/editorial/feminina-mobile.webp"><img src="/images/editorial/feminina.webp" alt="" width="1040" height="347"></picture>
+            <a class="feature-link" href="#catalogo" data-audience="Feminino"><p class="eyebrow"><span class="short-line"></span>Seleção feminina</p><h2>Curvas <em>douradas</em></h2><span class="text-link">Ver peças</span></a>
+          </article>
+          <article class="feature male panel" id="destaque-3">
+            <picture><source media="(max-width: 700px)" srcset="/images/editorial/masculina-mobile.webp"><img src="/images/editorial/masculina.webp" alt="" width="1040" height="347"></picture>
+            <a class="feature-link" href="#catalogo" data-audience="Masculino"><p class="eyebrow"><span class="short-line"></span>Seleção masculina</p><h2>Linhas <em>de prata</em></h2><span class="text-link">Ver peças</span></a>
+          </article>
+        </div>
+        <div class="dots" aria-label="Navegar pelos destaques"><button data-slide="0" aria-label="Coleção Essência" aria-pressed="true"></button><button data-slide="1" aria-label="Seleção feminina" aria-pressed="false"></button><button data-slide="2" aria-label="Seleção masculina" aria-pressed="false"></button></div>
+      </section>
+      <section class="catalog wrap" id="catalogo" aria-labelledby="catalog-title">
+        <div class="section-head"><div><p class="eyebrow"><span class="short-line"></span>Curadoria Orla</p><h2 id="catalog-title">Nosso catálogo</h2></div>
+          <label class="sort"><i data-icon="sort"></i><span class="sr-only">Ordenar peças</span><select id="order"><option value="featured">Destaques</option><option value="asc">Menor preço</option><option value="desc">Maior preço</option></select><i data-icon="chevron"></i></label>
+        </div>
+        <div class="catalog-tools"><div class="categories" aria-label="Categoria de joia"></div><span class="result-count" aria-live="polite"></span></div>
+        <div class="filter-summary" hidden><span></span><button id="clear-filter">Limpar filtros</button></div>
+        <div class="products"></div>
+      </section>
+    </main>
+    <footer><div class="wrap footer-inner"><a class="brand" href="#inicio"><img src="/monograma.webp" width="35" height="35" alt=""><span>ORLA<small>JOALHERIA</small></span></a><span>Catálogo de joias</span><a href="https://wa.me/5571983789492" target="_blank" rel="noopener noreferrer"><i data-icon="chat"></i> Atendimento pelo WhatsApp</a></div></footer>
+    <nav class="mobile-nav" aria-label="Atalhos do catálogo"><a href="#inicio"><i data-icon="home"></i>Início</a><a href="#catalogo" data-audience="Todas"><i data-icon="grid"></i>Catálogo</a><button data-search><i data-icon="search"></i>Buscar</button><button data-bag><i data-icon="bag"></i>Sacola <span class="bag-count">0</span></button></nav>
+    <dialog id="product-dialog" class="dialog product-dialog" aria-labelledby="product-title"></dialog>
+    <dialog id="bag-dialog" class="dialog bag-dialog" aria-labelledby="bag-title"></dialog>
+    <dialog id="search-dialog" class="dialog search-dialog" aria-labelledby="search-title"></dialog>
+    <noscript>Ative o JavaScript para explorar as peças e montar a sacola. <a href="https://wa.me/5571983789492">Falar com a Orla pelo WhatsApp</a>.</noscript>
+  </body>
+</html>

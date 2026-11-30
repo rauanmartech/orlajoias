@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.vercel/
+*.zip
+.env*
+.DS_Store
+/exemplo*.jpg
